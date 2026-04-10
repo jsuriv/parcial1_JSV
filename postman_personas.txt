@@ -1,0 +1,29 @@
+
+POST
+{
+  "ci": "1234567890",
+  "nombres": "Juan Carlos",
+  "primerApellido": "Pérez",
+  "segundoApellido": "López",
+  "fechaNacimiento": "1995-06-15"
+
+Otro ejemplo
+{
+  "ci": "0987654321",
+  "nombres": "María José",
+  "primerApellido": "García",
+  "segundoApellido": "Ramírez",
+  "fechaNacimiento": "2000-03-22"
+}
+
+PATCH
+Body
+{
+  "nombres": "Juan Carlos Modificado",
+  "primerApellido": "Pérez Nuevo"
+}
+
+Actualizar solo la fecha de nacimiento
+{
+  "fechaNacimiento": "1995-08-20"
+}
